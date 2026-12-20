@@ -1,0 +1,6 @@
+reviewId,bookId,userId,rating,reviewerName,date,comment
+1,1001,1,5,student1,2026-10-20,Essential algorithms reference with clear proofs and pseudocode.
+2,1006,1,5,student1,2026-11-05,Great practical implementations of sorting tries and graphs.
+3,1013,2,5,student2,2026-11-12,Outstanding explanation of distributed data systems.
+4,1041,2,5,student2,2026-11-22,Timeless dystopian literature with unforgettable themes.
+5,1055,1,5,student1,2026-12-01,Best visual introduction to BFS Dijkstra and dynamic programming.

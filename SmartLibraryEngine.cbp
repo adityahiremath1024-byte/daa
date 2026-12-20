@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="SMART LIBRARY ENGINE" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/SmartLibraryEngine" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+					<Add option="-Wall" />
+					<Add directory="Headers" />
+				</Compiler>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/SmartLibraryEngine" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+					<Add option="-Wall" />
+					<Add directory="Headers" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+			<Add option="-fexceptions" />
+			<Add directory="Headers" />
+		</Compiler>
+		<Unit filename="Headers/BookGraph.h" />
+		<Unit filename="Headers/Catalogue.h" />
+		<Unit filename="Headers/DiagnosticsAndTests.h" />
+		<Unit filename="Headers/ExtendedModules.h" />
+		<Unit filename="Headers/Models.h" />
+		<Unit filename="Headers/PerformanceLab.h" />
+		<Unit filename="Headers/Recommendation.h" />
+		<Unit filename="Headers/SearchEngine.h" />
+		<Unit filename="Headers/SmartLibraryApp.h" />
+		<Unit filename="Headers/Utilities.h" />
+		<Unit filename="Sources/BookGraph.cpp" />
+		<Unit filename="Sources/Catalogue.cpp" />
+		<Unit filename="Sources/DiagnosticsAndTests.cpp" />
+		<Unit filename="Sources/ExtendedModules.cpp" />
+		<Unit filename="Sources/PerformanceLab.cpp" />
+		<Unit filename="Sources/Recommendation.cpp" />
+		<Unit filename="Sources/SearchEngine.cpp" />
+		<Unit filename="Sources/SmartLibraryApp.cpp" />
+		<Unit filename="Sources/Utilities.cpp" />
+		<Unit filename="data/borrow_history.csv" />
+		<Unit filename="data/catalogue_data.csv" />
+		<Unit filename="data/reviews_data.csv" />
+		<Unit filename="data/users_data.csv" />
+		<Unit filename="main.cpp" />
+		<Extensions>
+			<lib_finder disable_auto="1" />
+		</Extensions>
+	</Project>
+</CodeBlocks_project_file>

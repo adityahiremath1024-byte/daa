@@ -1,0 +1,146 @@
+# depslib dependency file v1.0
+1797470164 source:c:\users\dell\onedrive\desktop\smartlibraryengine\main.cpp
+	"Headers/SmartLibraryApp.h"
+	"Headers/PerformanceLab.h"
+	"Headers/DiagnosticsAndTests.h"
+	<cstring>
+
+1797470164 c:\users\dell\onedrive\desktop\smartlibraryengine\headers\smartlibraryapp.h
+	"Models.h"
+	"Utilities.h"
+	"Catalogue.h"
+	"SearchEngine.h"
+	"BookGraph.h"
+	"Recommendation.h"
+	"ExtendedModules.h"
+
+1797470222 c:\users\dell\onedrive\desktop\smartlibraryengine\headers\models.h
+	<cstddef>
+
+1797469984 c:\users\dell\onedrive\desktop\smartlibraryengine\headers\utilities.h
+	"Models.h"
+	<ctime>
+
+1797469984 c:\users\dell\onedrive\desktop\smartlibraryengine\headers\catalogue.h
+	"Models.h"
+
+1797469985 c:\users\dell\onedrive\desktop\smartlibraryengine\headers\searchengine.h
+	"Models.h"
+	"Catalogue.h"
+	<cstddef>
+
+1797469985 c:\users\dell\onedrive\desktop\smartlibraryengine\headers\bookgraph.h
+	"Models.h"
+	"Catalogue.h"
+
+1797648967 c:\users\dell\onedrive\desktop\smartlibraryengine\headers\recommendation.h
+	"Models.h"
+	"Catalogue.h"
+	"BookGraph.h"
+
+1797648967 c:\users\dell\onedrive\desktop\smartlibraryengine\headers\extendedmodules.h
+	"Models.h"
+	"Catalogue.h"
+	"SearchEngine.h"
+	"BookGraph.h"
+	"Recommendation.h"
+
+1797470163 c:\users\dell\onedrive\desktop\smartlibraryengine\headers\performancelab.h
+	"Models.h"
+	"Catalogue.h"
+	"BookGraph.h"
+	"Recommendation.h"
+
+1797470164 c:\users\dell\onedrive\desktop\smartlibraryengine\headers\diagnosticsandtests.h
+	"Models.h"
+	"Catalogue.h"
+	"SearchEngine.h"
+	"BookGraph.h"
+	"Recommendation.h"
+
+1797469985 source:c:\users\dell\onedrive\desktop\smartlibraryengine\sources\bookgraph.cpp
+	"../Headers/BookGraph.h"
+	"../Headers/Utilities.h"
+	<iostream>
+	<cstdlib>
+	<cstring>
+	<iomanip>
+	<cstdio>
+
+1797469985 source:c:\users\dell\onedrive\desktop\smartlibraryengine\sources\catalogue.cpp
+	"../Headers/Catalogue.h"
+	"../Headers/Utilities.h"
+	<iostream>
+	<cstdlib>
+	<cstring>
+	<iomanip>
+	<cstdio>
+	<cmath>
+
+1797470164 source:c:\users\dell\onedrive\desktop\smartlibraryengine\sources\diagnosticsandtests.cpp
+	"../Headers/DiagnosticsAndTests.h"
+	"../Headers/ExtendedModules.h"
+	"../Headers/PerformanceLab.h"
+	"../Headers/Utilities.h"
+	<iostream>
+	<cstring>
+	<iomanip>
+	<cstdio>
+	<cctype>
+	<cmath>
+	<ctime>
+
+1797470164 source:c:\users\dell\onedrive\desktop\smartlibraryengine\sources\extendedmodules.cpp
+	"../Headers/ExtendedModules.h"
+	"../Headers/Utilities.h"
+	<iostream>
+	<cstdlib>
+	<cstring>
+	<iomanip>
+	<cstdio>
+	<cctype>
+
+1797470163 source:c:\users\dell\onedrive\desktop\smartlibraryengine\sources\performancelab.cpp
+	"../Headers/PerformanceLab.h"
+	"../Headers/SearchEngine.h"
+	"../Headers/Utilities.h"
+	<iostream>
+	<iomanip>
+	<cstdio>
+	<ctime>
+
+1797469985 source:c:\users\dell\onedrive\desktop\smartlibraryengine\sources\recommendation.cpp
+	"../Headers/Recommendation.h"
+	"../Headers/Utilities.h"
+	<iostream>
+	<cstring>
+	<iomanip>
+	<cstdio>
+	<cmath>
+	<ctime>
+
+1797469985 source:c:\users\dell\onedrive\desktop\smartlibraryengine\sources\searchengine.cpp
+	"../Headers/SearchEngine.h"
+	"../Headers/Utilities.h"
+	<iostream>
+	<cstring>
+	<cctype>
+
+1797470164 source:c:\users\dell\onedrive\desktop\smartlibraryengine\sources\smartlibraryapp.cpp
+	"../Headers/SmartLibraryApp.h"
+	"../Headers/PerformanceLab.h"
+	"../Headers/DiagnosticsAndTests.h"
+	<iostream>
+	<iomanip>
+	<cstdio>
+	<ctime>
+
+1797469984 source:c:\users\dell\onedrive\desktop\smartlibraryengine\sources\utilities.cpp
+	"../Headers/Utilities.h"
+	<iostream>
+	<cstdlib>
+	<cstring>
+	<iomanip>
+	<cstdio>
+	<cctype>
+

@@ -1,0 +1,4 @@
+userId,username,password,fullName,role,budgetMins,favGenres,favAuthors,readIds
+1,student1,pass123,Aarav Sharma,1,900,Algorithms|AI,Thomas Cormen|Martin Kleppmann,1001|1006|1055
+2,student2,pass123,Priya Nair,1,750,Literature|Science Fiction,George Orwell|Carl Sagan,1041|1039
+3,admin,admin123,Chief Librarian,2,1200,,,
